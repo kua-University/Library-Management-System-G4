@@ -1,225 +1,268 @@
 # Library-Management-System-G4
 A Library Management System developed by Group 4 using Agile Scrum methodology. This project manages book records, borrowing, returning, and library resources while practicing Scrum collaboration through GitHub.
-# Library Management System
-## Group 4 — Agile Scrum Simulation
-
-> **Repository:** `Library-Management-System-G4`  
-> **Organization:** `kua-University`  
-> **Project type:** Academic group project  
-> **Development approach:** Agile Scrum
-
----
+# Library Management System – Group 4
 
 ## 1. Project Overview
 
-The Library Management System (LMS) is a proposed software system for organizing common library activities. It is intended to help library staff maintain book records and manage library members, while making it easier to record book borrowing and returns.
+The Library Management System is a group project developed as part of the Agile Scrum Simulation with GitHub course activity.
 
-This repository is also used to demonstrate teamwork and Scrum practices with GitHub. The group will manage requirements as GitHub Issues, plan and track Sprint work with a GitHub Project Board, and collaborate through feature branches and Pull Requests.
+The project aims to organize common library activities, including managing book records, registering library members, and recording book borrowing and returning transactions.
+
+The project also demonstrates how the Scrum framework and GitHub tools can be used to plan, organize, track, review, and manage collaborative software development.
 
 ## 2. Product Goal
 
-**To build a simple, reliable, and user-friendly Library Management System that enables library staff to manage book information and member records, and to track book borrowing and returns accurately.**
+To develop a simple, organized, and user-friendly Library Management System that helps librarians manage book records and library members efficiently while keeping track of book borrowing and returning activities.
 
 ## 3. Project Objectives
 
-- Keep organized records of books in the library.
-- Allow users to find books using information such as title, author, or category.
-- Maintain basic library member records.
-- Record book borrowing and returning transactions.
-- Update a book's availability when it is borrowed or returned.
-- Practice collaborative software development using GitHub and Scrum.
+- Maintain accurate records of books available in the library.
+- Allow users to search for books by title, author, or ISBN.
+- Register and manage library members.
+- Record book borrowing and returning activities.
+- Improve the organization of library resources.
+- Practice teamwork, version control, and Agile Scrum collaboration using GitHub.
 
 ## 4. Planned System Features
 
-The following features describe the intended project scope. The team will prioritize and implement them through the Product Backlog and Sprint.
-
 ### 4.1 Book Management
 
-- **Add a book:** Create a record for a newly acquired book.
-- **View books:** Display the books registered in the system.
-- **Update a book:** Edit details such as title, author, ISBN, or category.
-- **Remove a book:** Remove a book record when authorized.
-- **Search books:** Find books by title, author, ISBN, or category.
-- **Check availability:** Show whether a book is available or currently borrowed.
+- Add new books to the library.
+- Update existing book information.
+- Search for books by title, author, or ISBN.
+- Track book availability.
 
 ### 4.2 Member Management
 
-- **Register a member:** Create a library member record.
-- **View members:** Display registered members.
-- **Update member details:** Edit a member's information.
-- **Remove or deactivate a member:** Manage a member record when appropriate.
+- Register new library members.
+- Store and manage member information.
+- Maintain organized member records.
 
 ### 4.3 Borrowing and Returning
 
-- **Borrow a book:** Record which member borrows which book and the borrowing date.
-- **Return a book:** Record the return and update the book's availability.
-- **View borrowing records:** Show current and previous borrowing transactions.
-- **Track due dates:** Record or display the expected return date, if included in the implemented version.
+- Record book borrowing transactions.
+- Associate borrowed books with registered members.
+- Record returned books.
+- Update book availability after a return.
 
-## 5. Scrum Team Organization
+## 5. Scrum Roles and Team Structure
 
-The group will organize its work using the Scrum accountabilities and development teams below. Replace the placeholders with the actual names of the group members.
+The group follows the Scrum framework, with members taking responsibility for product management, facilitating the Scrum process, and developing the planned system features.
 
-### 5.1 Scrum Roles
-
-| Scrum accountability | Assigned member | Main responsibility |
+| Scrum Role | Assigned Member | Responsibility |
 |---|---|---|
-| Product Owner | Kanofi Wesenu | Communicates the product goal, manages and prioritizes the Product Backlog, and clarifies requirements. |
-| Scrum Master | Israel Dinku | Helps the group understand and apply Scrum, facilitates Scrum events, and helps address obstacles. |
+| Product Owner | Kanofi Wesenu | Defines the Product Goal, manages the Product Backlog, and prioritizes work. |
+| Scrum Master | Israel Dinku | Supports the Scrum process, facilitates collaboration, and helps the team follow its workflow. |
 
-The Product Owner and Scrum Master may also contribute to development work if the group agrees, while continuing to fulfil their Scrum responsibilities.
+### Development Team 1 – Book Management
 
-### 5.2 Development Team 1 — Book Management
+Members:
+- Esetemariyam Haileamlak
+- Israel Dinku
 
-**Main area:** Book records, searching, and availability.
+Responsibilities:
+- Add new books.
+- Update book information.
+- Search for books.
+- Manage book records.
 
-| Responsibility | Description |
+### Development Team 2 – Member and Transaction Management
+
+Members:
+- Kanofi Wesenu
+- Kalkidan Fisseha
+
+Responsibilities:
+- Register library members.
+- Manage member information.
+- Handle borrowing transactions.
+- Handle book-return transactions.
+
+A member may hold a Scrum role while also contributing to a Development Team.
+
+## 6. Product Backlog – User Stories
+
+The following user stories represent the main requirements identified for the Library Management System.
+
+### Issue #1: Add a New Book
+
+User Story:  
+As a librarian, I want to add a new book so that its information is recorded in the library system.
+
+Acceptance Criteria:
+- The librarian can enter book information.
+- Required book details are provided.
+- The new book can be saved.
+- The registered book appears in the book list.
+
+### Issue #2: Update Book Information
+
+User Story:  
+As a librarian, I want to update book information so that the library records remain accurate.
+
+Acceptance Criteria:
+- The librarian can select an existing book.
+- Book information can be modified.
+- Updated information can be saved.
+- The updated details are displayed.
+
+### Issue #3: Search for Books
+
+User Story:  
+As a library user, I want to search for books by title, author, or ISBN so that I can find the books I need.
+
+Acceptance Criteria:
+- Users can enter a search keyword.
+- The system searches using the provided information.
+- Matching books are displayed.
+- A message is displayed when no matching books are found.
+
+### Issue #4: Register Library Members
+
+User Story:  
+As a librarian, I want to register new library members so that their information is stored in the system.
+[12/22/2026 6:45 PM] Kamado Tanjiro: Acceptance Criteria:
+- The librarian can enter member information.
+- Required member details are provided.
+- Member information can be saved.
+- Registered members appear in the member list.
+
+### Issue #5: Borrow a Book
+
+User Story:  
+As a registered member, I want to borrow an available book so that I can use it.
+
+Acceptance Criteria:
+- The member can request an available book.
+- The borrowing transaction is recorded.
+- The borrowed book is associated with the member.
+- The book's availability is updated.
+
+### Issue #6: Return a Book
+
+User Story:  
+As a librarian, I want to record returned books so that their availability can be updated.
+
+Acceptance Criteria:
+- The librarian can identify the borrowed book.
+- The return transaction is recorded.
+- The book's availability is updated.
+- The return information is reflected in the system.
+
+## 7. GitHub Project Board and Sprint Management
+
+GitHub Projects is used to organize the Product Backlog and track the progress of work during the Sprint.
+
+The project board contains the following columns:
+
+| Column | Description |
 |---|---|
-| Add books | Create book records with the required details. |
-| View books | Display registered book information. |
-| Update books | Modify existing book details. |
-| Remove books | Remove or deactivate book records when appropriate. |
-| Search books | Search using title, author, ISBN, or category. |
-| Book availability | Display whether a book is available or borrowed and coordinate availability updates with borrowing features. |
+| Backlog | Issues that have not yet been selected for the current Sprint. |
+| Sprint To-Do | Issues selected for the Sprint but not yet started. |
+| In Progress | Issues currently being worked on. |
+| In Review | Issues awaiting review through a Pull Request. |
+| Done | Completed work that meets the agreed criteria. |
 
-**Team members**
+### Current Sprint Board Status
 
-1. Esetemariam Hayleamlak
-2. Israel Dinku
-
-### 5.3 Development Team 2 — Member and Transaction Management
-
-**Main area:** Library member records, borrowing, and returns.
-
-| Responsibility | Description |
+| Status | Issues |
 |---|---|
-| Register members | Create library member records. |
-| View members | Display registered member information. |
-| Update members | Modify member details. |
-| Manage member records | Remove or deactivate records when appropriate. |
-| Borrow books | Record a borrowing transaction for a member and an available book. |
-| Return books | Record a return and coordinate the book's availability update. |
-| Borrowing history | Display current and previous borrowing transactions. |
+| Done | #1 Add a New Book; #3 Search for Books |
+| Sprint To-Do | #4 Register Library Members; #5 Borrow a Book |
+| Backlog | #2 Update Book Information; #6 Return a Book |
+| In Progress | No issues currently reported |
+| In Review | No issues currently reported |
 
-**Team members**
+## 8. Team Workflow
 
-1. Kanofi Wesenu
-2. Kalkidan Fisseha
+The team follows the Scrum workflow below when managing and completing project tasks:
 
-### 5.4 How the Development Teams Work Together
-
-Both teams contribute to **one Library Management System**. Their responsibilities are divided by feature area, but some features require coordination.
-
-**Example: borrowing and returning a book**
-
-1. Team 1 creates and maintains the book record and its availability information.
-2. Team 2 records a member's request to borrow an available book.
-3. After a successful borrowing transaction, the system should show the book as borrowed or unavailable.
-4. When the book is returned, Team 2 records the return.
-5. The book's availability is updated so that it can be borrowed again.
-
-The teams should agree on shared data fields and interfaces before integrating their work. They should also test the combined features together.
-
-## 6. Initial User Stories
-
-The following are proposed starting user stories for the Product Backlog. Each story should be created as a GitHub Issue, refined with acceptance criteria, and assigned to a responsible team member.
-
-| ID | User story | Suggested team |
-|---|---|---|
-| US-01 | As a librarian, I want to add a book so that new books can be registered in the system. | Team 1 |
-| US-02 | As a librarian, I want to update book details so that book records remain accurate. | Team 1 |
-| US-03 | As a library user, I want to search for books so that I can find the book I need. | Team 1 |
-| US-04 | As a librarian, I want to register a member so that library users can be recorded. | Team 2 |
-| US-05 | As a librarian, I want to record a book borrowing so that I can track which member has borrowed a book. | Team 2 |
-| US-06 | As a librarian, I want to record a book return so that the transaction is completed and the book can become available again. | Team 2 |
-
-These are initial examples, not a claim that the features have already been implemented. The Product Owner and team should confirm and prioritize them.
-
-## 7. GitHub Project Board and Sprint Workflow
-
-The group will use a GitHub Project Board with the following workflow columns:
-
-| Column | Purpose |
-|---|---|
-| **Backlog** | All identified work that may be done in the product. |
-| **Sprint To-Do** | Issues selected for the current Sprint. |
-| **In Progress** | Issues currently being worked on. |
-| **In Review** | Work submitted for review through a Pull Request. |
-| **Done** | Work that meets the team's completion criteria and has been merged. |
-
-### Suggested workflow
-
-1. The Product Owner adds and prioritizes work in the Backlog.
-2. During Sprint Planning, the team selects achievable Issues and moves them to Sprint To-Do.
+1. The Product Owner creates, reviews, and prioritizes work items in the Product Backlog.
+2. During Sprint Planning, the team selects achievable Issues and moves them from Backlog to Sprint To-Do.
 3. A developer takes an assigned Issue and moves it to In Progress.
-4. The developer creates a feature branch and implements the change.
-5. The developer opens a Pull Request and links the Issue.
-6. Another team member reviews and, where appropriate, requests changes or approves the Pull Request.
-7. After the required review and successful checks, the change is merged into `main`.
-8. The Issue is closed and the Project item is moved to Done when the agreed completion criteria are met.
+4. The developer creates a separate feature branch and works on the assigned task.
+5. After completing the task, the developer opens a Pull Request and links it to the related Issue.
+6. Another team member reviews the Pull Request and either requests changes or approves it.
+7. After the review is approved and required checks are completed, the Pull Request is merged into main.
+8. The related Issue is closed, and its Project Board item is moved to Done when the agreed completion criteria are met.
 
-## 8. Branching and Pull Request Guidelines
+## 9. Branching and Pull Request Guidelines
 
-To keep the `main` branch organized, developers should work on separate feature branches.
+To maintain an organized and stable main branch, developers should work on separate feature branches.
 
-**Suggested branch naming examples**
+### Suggested Branch Naming Examples
 
-- `feature/add-book`
-- `feature/update-book`
-- `feature/search-books`
-- `feature/register-member`
-- `feature/borrow-book`
-- `feature/return-book`
+- feature/add-book
+- feature/update-book
+- feature/search-books
+- feature/register-member
+- feature/borrow-book
+- feature/return-book
 
-**Pull Request requirements**
+### Pull Request Requirements
 
-- Explain what the change does.
-- Link the related Issue using `Closes #<issue-number>`.
-- Ask another team member to review the changes.
-- Address review feedback before merging.
-- Merge only after the team has completed its review and any required checks.
+- Clearly explain the purpose of the changes.
+- Link the related Issue using Closes #<issue-number>.
+- Request a review from another team member.
+- Address any feedback before merging.
+- Merge only after the review and required checks are completed.
 
-The assignment requires at least **two Pull Requests** linked to Issues, reviewed, and merged into `main`.
+### Completed Pull Requests
 
-## 9. Definition of Done
+1. Add Book Management Feature
+- Related Issue: #1
+- Branch: feature/add-book
+- File added: books.md
+- Reviewed and approved by another team member.
+- Successfully merged into main.
 
-A task can be considered Done when:
+2. Add Book Search Feature
+- Related Issue: #3
+- Branch: feature/search-books
+- File added: search.md
+- Reviewed and approved by another team member.
+- Successfully merged into main.
 
-- The agreed requirements and acceptance criteria for the Issue are met.
-- The change has been tested appropriately.
-- The code or documentation has been committed to the correct feature branch.
-- A Pull Request has been reviewed and approved according to the team's agreement.
-- The Pull Request has been merged into `main`.
-- The related Issue and GitHub Project Board item have been updated.
+These Pull Requests demonstrate the team's use of feature branches, Issue linking, collaborative review, and merging through GitHub.
 
-## 10. Tools and Technologies
+Note: The two completed Pull Requests contain Markdown documentation describing the proposed features. They do not represent fully implemented or tested application functionality.
 
-The group may update this list to reflect the tools actually selected and used.
+## 10. Definition of Done
 
-- **Git:** Version control.
-- **GitHub:** Repository hosting and collaboration.
-- **GitHub Issues:** User stories, tasks, and work tracking.
-- **GitHub Projects:** Product Backlog and Sprint board.
-- **GitHub Pull Requests:** Code review and merging.
-- **Markdown:** Project documentation.
+A task is considered Done when:
+[12/22/2026 6:45 PM] Kamado Tanjiro: - All agreed requirements and acceptance criteria have been met.
+- The changes have been committed to the appropriate feature branch.
+- The Pull Request has been reviewed and approved by another team member.
+- Required tests and checks have been completed, where applicable.
+- The Pull Request has been successfully merged into main.
+- The related Issue has been closed and the Project Board item moved to Done.
 
-## 11. Group Members
+## 11. Tools and Technologies
 
-Add the full names of all group members below, including anyone serving in more than one capacity.
+The team uses the following tools to support project development and collaboration:
 
-| No. | Full name | Scrum role / development team |
-|---:|---|---|
-| 1 | Kanofi Wesenu | Product Owner |
-| 2 | Israel Dinku | Scrum Master |
+- Git: Version control and source code management.
+- GitHub: Repository hosting and team collaboration.
+- GitHub Issues: Managing user stories and project tasks.
+- GitHub Projects: Managing the Product Backlog and Sprint workflow.
+- GitHub Pull Requests: Reviewing and merging changes.
+- Markdown: Writing project documentation.
+
+## 12. Group Members and Responsibilities
+
+| No. | Full Name | Scrum Role / Development Team |
+|---|---|---|
+| 1 | Kanofi Wesenu | Product Owner; Development Team 2 |
+| 2 | Israel Dinku | Scrum Master; Development Team 1 |
 | 3 | Esetemariyam Haileamlak | Development Team 1 |
-| 4 | Israel Dinku | Development Team 1 |
-| 5 | Kanofi Wesenu | Development Team 2 |
-| 6 | Kalkidan Fisseha | Development Team 2 |
+| 4 | Kalkidan Fisseha | Development Team 2 |
+
+A member may perform a Scrum role while also contributing to a Development Team.
 
 ---
 
-**Course activity:** Agile Scrum Simulation with GitHub  
-**Group:** 4  
-**Repository:** `Library-Management-System-G4`
+Course Activity: Agile Scrum Simulation with GitHub  
+Group: 4  
+Repository: kua-University/Library-Management-System-G4
 
 
